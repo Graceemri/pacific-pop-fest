@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pacific Pop Fest — Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+<nav class="site-nav">
+  <a class="logo" href="index.html">
+    <img src="assets/logo.svg" alt="Pacific Pop Fest logo" />
+    <span>Pacific Pop Fest</span>
+  </a>
+  <button class="nav-toggle" aria-label="Open Menu" aria-expanded="false">☰</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="program.html">Programming</a></li>
+    <li><a href="tickets.html">Ticketing</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+  <main class="page">
+    <header class="page-header">
+      <h1>Contact Us</h1>
+      <p>Questions, media, or sponsorships? We’d love to hear from you.</p>
+    </header>
+
+    <section class="contact-grid">
+      <form class="contact-form" onsubmit="event.preventDefault(); this.reset(); alert('Thanks for your message!');">
+        <label for="name">Name</label>
+        <input id="name" required />
+        <label for="email">Email</label>
+        <input id="email" type="email" required />
+        <label for="msg">Message</label>
+        <textarea id="msg" rows="6" required></textarea>
+        <button class="btn btn-primary">Send</button>
+      </form>
+
+      <div class="contact-side">
+        <h2>Press &amp; Media</h2>
+        <p>Email: <a href="mailto:press@pacificpopfest.ca">press@pacificpopfest.ca</a></p>
+        <h2>Sponsorships</h2>
+        <p>Email: <a href="mailto:sponsors@pacificpopfest.ca">sponsors@pacificpopfest.ca</a></p>
+        <h2>Follow</h2>
+        <p><a href="#">Instagram</a> • <a href="#">TikTok</a> • <a href="#">Threads</a></p>
+      </div>
+    </section>
+  </main>
+  
+<footer class="site-footer">
+  <div class="sponsors">
+    <h3>Presented by</h3>
+    <div class="sponsor-logos marquee">
+      <div class="marquee-track">
+        <img src="https://www.canada.ca/etc/designs/canada/wet-boew/assets/sig-blk-en.svg" alt="Government of Canada" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Flag_of_British_Columbia.svg" alt="Government of British Columbia" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Coat_of_arms_of_Vancouver.svg" alt="City of Vancouver" />
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=600&auto=format&fit=crop" alt="Granville Brewing Co." />
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600&auto=format&fit=crop" alt="West Coast Coffee Roasters" />
+        <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=600&auto=format&fit=crop" alt="Lighthouse Tech" />
+      </div>
+    </div>
+  </div>
+  <p class="smallprint">© 2025 Pacific Pop Fest • Vancouver, BC • <a href="contact.html">Contact us</a></p>
+</footer>
+<script>
+  // Mobile nav toggle
+  const btn = document.querySelector('.nav-toggle');
+  const links = document.querySelector('.nav-links');
+  if (btn && links) {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      links.classList.toggle('open');
+    });
+  }
+</script>
+
+</body>
+</html>
